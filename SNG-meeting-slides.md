@@ -1,3 +1,3 @@
-Link the PPT slides for meetings discussing SNG Alg progress:
+Link to the PPT slides for meetings discussing SNG Alg progress:
 
 - [13 Feb 2020](https://docs.google.com/presentation/d/1mDFceZ6nTbJkOZrM5hmyS12wRWbOjZeX4IM1iyiH0dI/edit?usp=sharing)
